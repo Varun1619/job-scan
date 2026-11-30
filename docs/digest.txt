@@ -1,4 +1,9 @@
-Top 10 of 10 — last 24h — Nov 30, 6:29 PM EST
+Top 15 of 24 — last 24h — Nov 30, 6:57 PM EST
+
+ 72  [  <1h]  Stripe — Analytics Engineer
+            posted Nov 30, 2026, 6:42 PM EST
+            New York or San Francisco | H1B 219
+            https://stripe.com/jobs/search?gh_jid=8430938
 
  72  [today]  Together AI — GTM Data Analytics Engineer
             posted Nov 29, 2026 (date only)
@@ -10,15 +15,15 @@ Top 10 of 10 — last 24h — Nov 30, 6:29 PM EST
             Rincon, GA, United States
             https://jobright.ai/jobs/info/6abc7c88fbb3359bcc7d20e3?utm_campaign=Data%20Analysis&utm_source=1103
 
- 70  [today]  Swyft Fiber — Data Analyst I
-            posted Nov 30, 2026 (date only)
-            Metairie, LA, United States
-            https://jobright.ai/jobs/info/6b0ddb514ecd54c2a7ecb7d0?utm_campaign=Data%20Analysis&utm_source=1103
-
  70  [today]  Dot Foods — Associate Master Data Analyst
             posted Nov 30, 2026 (date only)
             Mt. Sterling, IL, United States
             https://jobright.ai/jobs/info/6b0daaa5621caf01dbd9d38b?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 70  [today]  Swyft Fiber — Data Analyst I
+            posted Nov 30, 2026 (date only)
+            Metairie, LA, United States
+            https://jobright.ai/jobs/info/6b0ddb514ecd54c2a7ecb7d0?utm_campaign=Data%20Analysis&utm_source=1103
 
  67  [today]  Wiland — Predictive Analytics Analyst
             posted Nov 30, 2026 (date only)
@@ -35,17 +40,37 @@ Top 10 of 10 — last 24h — Nov 30, 6:29 PM EST
             New York, NY, United States | H1B 4202
             https://jobright.ai/jobs/info/6b0d7f5a4ecd54c2a7ec8514?utm_campaign=Data%20Analysis&utm_source=1103
 
+ 66  [   6h]  Axon — Sr Machine Learning Engineer II
+            posted Nov 30, 2026, 12:12 PM EST
+            Seattle, Washington, United States
+            https://job-boards.greenhouse.io/axon/jobs/7788918003
+
+ 63  [   4h]  Moloco — Data Scientist II, Product - Moloco Commerce Media
+            posted Nov 30, 2026, 2:14 PM EST
+            Menlo Park, California, United States
+            https://job-boards.greenhouse.io/moloco/jobs/7985823003
+
  63  [  23h]  Fifth Third Bank — Data Scientist New Grad - Decision Sciences Group
             posted Nov 29, 2026, 7:00 PM EST
             Cincinnati, OH
             https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Data-Scientist--Decision-Sciences-Group--Graduate-Program-_R75599
+
+ 62  [   2h]  LaunchDarkly — GTM AI Engineer
+            posted Nov 30, 2026, 4:49 PM EST
+            Remote - US
+            https://job-boards.greenhouse.io/launchdarkly/jobs/8217232003
+
+ 59  [today]  Peraton — Data Scientist
+            posted Nov 30, 2026 (date only)
+            Washington, DC, United States
+            https://jobright.ai/jobs/info/6b0d9820621caf01dbd9c69f?utm_campaign=Data%20Analysis&utm_source=1103
 
  59  [today]  FanDuel — Data Scientist, Risk
             posted Nov 30, 2026 (date only)
             Jersey City, NJ, United States
             https://jobright.ai/jobs/info/6ae0ed4f829a3bada15f89e7?utm_campaign=Data%20Analysis&utm_source=1103
 
- 59  [today]  Peraton — Data Scientist
-            posted Nov 30, 2026 (date only)
-            Washington, DC, United States
-            https://jobright.ai/jobs/info/6b0d9820621caf01dbd9c69f?utm_campaign=Data%20Analysis&utm_source=1103
+ 56  [   6h]  Axon — Senior Machine Learning Engineer
+            posted Nov 30, 2026, 12:12 PM EST
+            Seattle, Washington, United States
+            https://job-boards.greenhouse.io/axon/jobs/7888103003
