@@ -1,76 +1,76 @@
-Top 15 of 56 — last 24h — Dec 2, 3:34 AM EST
+Top 15 of 22 — last 24h — Dec 3, 7:45 AM EST
 
- 75  [  12h]  Resultant — Junior Data Engineer - Databricks
-            posted Dec 1, 2026, 3:27 PM EST
-            Indianapolis, IN
-            https://jobs.smartrecruiters.com/Resultant/744000164646320
+ 75  [  13h]  Marcus Thomas — Associate Data Engineer
+            posted Dec 2, 2026, 6:37 PM EST
+            Cleveland, OH
+            https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92
 
- 70  [today]  Upper Peninsula Health Plan (UPHP) — Health Data Analyst I
-            posted Dec 1, 2026 (date only)
-            Marquette, MI, United States
-            https://jobright.ai/jobs/info/6b0f14b97e6652edfa94e9e7?utm_campaign=Data%20Analysis&utm_source=1103
+ 72  [  15h]  Air — Data Engineer
+            posted Dec 2, 2026, 4:02 PM EST
+            Pittsburgh, PA
+            https://job-boards.greenhouse.io/air/jobs/4531343009
 
- 70  [today]  Torentify — Data Analyst I - Remote
-            posted Dec 1, 2026 (date only)
-            Stafford, VA, United States
-            https://jobright.ai/jobs/info/6b0ed5478da39f9dd1b9356a?utm_campaign=Data%20Analysis&utm_source=1103
-
- 70  [today]  Detroit Public Schools Community District — Program Associate I - Data Analyst, Assessments
-            posted Dec 1, 2026 (date only)
-            Detroit, MI, United States
-            https://jobright.ai/jobs/info/6b0f741b30338aab090ab3dd?utm_campaign=Data%20Analysis&utm_source=1103
-
- 70  [today]  Mass General Brigham — Data Analyst I
-            posted Dec 1, 2026 (date only)
-            Boston, MA, United States
-            https://jobright.ai/jobs/info/6b0ed943ee8438c63c01604a?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  Wilson Daniels — BI Analyst
-            posted Dec 1, 2026 (date only)
-            New York, NY, United States
-            https://jobright.ai/jobs/info/6b0f4df4e67c242f77940af0?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  Calero — Data Analyst
-            posted Dec 1, 2026 (date only)
-            Rochester, New York, United States
-            https://jobright.ai/jobs/info/6b0f64e93537ca63765f7207?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  [Metropolitan Transportation Authority](https:/mta.info/) — Transit Management Analyst Series (Data Analytics Analyst)
-            posted Dec 1, 2026 (date only)
-            New York, NY, United States
-            https://jobright.ai/jobs/info/6b0f1c00ee8438c63c018aef?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  Arrive Logistics — Reporting Analyst
-            posted Dec 1, 2026 (date only)
+ 70  [today]  Northwestern University — Research Data Analyst Associate
+            posted Dec 2, 2026 (date only)
             Chicago, IL, United States
-            https://jobright.ai/jobs/info/6afb406c7f9ead6668ea0108?utm_campaign=Data%20Analysis&utm_source=1103
+            https://jobright.ai/jobs/info/6b10bb89277b2b5c22f49194?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Planet Technologies — Data Analyst
-            posted Dec 1, 2026 (date only)
-            Washington, DC, United States
-            https://jobright.ai/jobs/info/6af739c83ba46d7b6c1644b8?utm_campaign=Data%20Analysis&utm_source=1103
+ 70  [today]  STV — Data Analyst I
+            posted Dec 2, 2026 (date only)
+            New York, NY, United States
+            https://jobright.ai/jobs/info/6af4a9e89144106c56a20493?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Post Consumer Brands — Business Intelligence Analyst
-            posted Dec 1, 2026 (date only)
-            Lakeville, MN, United States
-            https://jobright.ai/jobs/info/6b0f104a9494bbeafd9affd0?utm_campaign=Data%20Analysis&utm_source=1103
+ 70  [today]  University of Central Florida — Business Data Analyst I (TEMP)
+            posted Dec 2, 2026 (date only)
+            UCF HSC at Lake Nona, Orlando, Florida, United States
+            https://jobright.ai/jobs/info/6b10603b2359c0f0a54eb217?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Surescripts — Analytics Analyst
-            posted Dec 1, 2026 (date only)
-            United States
-            https://jobright.ai/jobs/info/6af2487c1aaffa49f73835d7?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [today]  CTtransit — Data Analyst
+            posted Dec 3, 2026 (date only)
+            Lexington, KY, United States
+            https://jobright.ai/jobs/info/6b112e653cc7346fb0b2b4d7?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  CDK Global — Pricing Data Analyst
-            posted Dec 1, 2026 (date only)
-            Hoffman Estates, IL, United States
-            https://jobright.ai/jobs/info/6af1f54d62fb9f5fcd892164?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [today]  Torentify — Business Data Analyst - 100% Remote Work
+            posted Dec 2, 2026 (date only)
+            Continental United States, United States
+            https://jobright.ai/jobs/info/6b111d26277b2b5c22f4abe2?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Post Holdings — Business Intelligence Analyst
-            posted Dec 1, 2026 (date only)
-            Lakeville, MN, United States
-            https://jobright.ai/jobs/info/6b0f29dd1878ab7c82032f08?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [today]  CoverageX — Data Analyst
+            posted Dec 2, 2026 (date only)
+            Newport Beach, CA, United States
+            https://jobright.ai/jobs/info/6b103c926aaa284d4e1ff6fd?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Michael Foods — Business Intelligence Analyst
-            posted Dec 1, 2026 (date only)
-            Lakeville, MN, United States
-            https://jobright.ai/jobs/info/6b0f10717e6652edfa94e550?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [  13h]  iSoftStone — Data Analyst
+            posted Dec 2, 2026, 6:23 PM EST
+            Menlo Park, CA
+            https://jobs.jobvite.com/isoftstone/job/oUDaBfw2?nl=1&nl=1&fr=false
+
+ 66  [  12h]  Capgemini — Junior Data & AI Engineer
+            posted Dec 2, 2026, 6:55 PM EST
+            New York, NY
+            https://go.vansh.nyc/1PC
+
+ 63  [today]  TikTok — Data Scientist Graduate (Multimedia) - 2027 Start
+            posted Dec 3, 2026 (date only)
+            San Jose, CA, United States | H1B 1800
+            https://jobright.ai/jobs/info/6a7fcfcfb56bea5779c0f6d7?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 63  [today]  Atlassian — Data Scientist, 2027 Graduate U.S.
+            posted Dec 2, 2026 (date only)
+            Seattle, WA, United States
+            https://jobright.ai/jobs/info/6b074aa520135524ca72b98f?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 63  [today]  TikTok — Data Scientist Graduate (Multimedia) - 2027 Start
+            posted Dec 2, 2026 (date only)
+            San Jose, CA, United States | H1B 1800
+            https://jobright.ai/jobs/info/6a7d6bb283621355407ae12e?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 63  [  15h]  DataVisor — Data Scientist Entry Level - LLMs for Fraud Detection
+            posted Dec 2, 2026, 3:51 PM EST
+            Mountain View, CA
+            https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply
+
+ 62  [  16h]  Diversified Services Network — Generative AI Engineer
+            posted Dec 2, 2026, 3:41 PM EST
+            Chillicothe, IL
+            https://apply.workable.com/dsn/j/3DCC791FCE/apply
