@@ -1,4 +1,4 @@
-Top 15 of 30 — last 24h — Dec 4, 2:17 PM EST
+Top 15 of 40 — last 24h — Dec 4, 2:38 PM EST
 
  75  [today]  Zoro.com — Analytics Engineer I
             posted Dec 3, 2026 (date only)
@@ -10,25 +10,40 @@ Top 15 of 30 — last 24h — Dec 4, 2:17 PM EST
             Mettawa, IL
             https://jobs.smartrecruiters.com/AbbVie/3743990017239256
 
+ 72  [  <1h]  Cloudflare — Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)
+            posted Dec 4, 2026, 2:24 PM EST
+            Hybrid | H1B 126
+            https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801
+
+ 72  [  <1h]  Cloudflare — Data Engineer
+            posted Dec 4, 2026, 2:24 PM EST
+            Hybrid | H1B 126
+            https://boards.greenhouse.io/cloudflare/jobs/8055118?gh_jid=8055118
+
  72  [today]  PepsiCo — Analytics Platform Engineer
             posted Dec 4, 2026 (date only)
             New York, NY, United States
             https://jobright.ai/jobs/info/6aa0083d500b01124c77670c?utm_campaign=Data%20Analysis&utm_source=1103
 
- 70  [today]  Northwestern University — Research Data Analyst Associate
+ 70  [today]  Colas USA — Business Intelligence Developer - I
             posted Dec 3, 2026 (date only)
-            Chicago, IL, United States
-            https://jobright.ai/jobs/info/6b10bb89277b2b5c22f49194?utm_campaign=Data%20Analysis&utm_source=1103
+            Tonawanda, NY, United States
+            https://jobright.ai/jobs/info/6b11a5c93a8d78505c9bd6b8?utm_campaign=Data%20Analysis&utm_source=1103
 
  70  [today]  Churchill Downs Incorporated — Junior Data Analyst
             posted Dec 3, 2026 (date only)
             Louisville, KY, United States
             https://jobright.ai/jobs/info/6b120b20085aa0770a931ef1?utm_campaign=Data%20Analysis&utm_source=1103
 
- 70  [today]  Colas USA — Business Intelligence Developer - I
+ 70  [today]  Northwestern University — Research Data Analyst Associate
             posted Dec 3, 2026 (date only)
-            Tonawanda, NY, United States
-            https://jobright.ai/jobs/info/6b11a5c93a8d78505c9bd6b8?utm_campaign=Data%20Analysis&utm_source=1103
+            Chicago, IL, United States
+            https://jobright.ai/jobs/info/6b10bb89277b2b5c22f49194?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 67  [  <1h]  Cloudflare — Data Analyst
+            posted Dec 4, 2026, 2:24 PM EST
+            Hybrid | H1B 126
+            https://boards.greenhouse.io/cloudflare/jobs/8109620?gh_jid=8109620
 
  67  [today]  Structure USA — Data Analyst
             posted Dec 4, 2026 (date only)
@@ -40,6 +55,11 @@ Top 15 of 30 — last 24h — Dec 4, 2:17 PM EST
             Lexington, KY, United States
             https://jobright.ai/jobs/info/6b112e653cc7346fb0b2b4d7?utm_campaign=Data%20Analysis&utm_source=1103
 
+ 67  [today]  CHEManager International — Research Data Analyst
+            posted Dec 3, 2026 (date only)
+            Sioux Falls, SD, United States
+            https://jobright.ai/jobs/info/6b11b19da7230599b17db60e?utm_campaign=Data%20Analysis&utm_source=1103
+
  67  [today]  Milliman — Healthcare Data Analyst (MedInsight)
             posted Dec 3, 2026 (date only)
             Seattle, Washington, United States
@@ -50,27 +70,7 @@ Top 15 of 30 — last 24h — Dec 4, 2:17 PM EST
             Raleigh, NC, United States | H1B 1000
             https://jobright.ai/jobs/info/6ae241d205a39c3e2c718615?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Northeastern University — Data Analyst
-            posted Dec 3, 2026 (date only)
-            Boston, MA, United States
-            https://jobright.ai/jobs/info/6b11d9cb59467c9f3c096fc1?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  CHEManager International — Research Data Analyst
-            posted Dec 3, 2026 (date only)
-            Sioux Falls, SD, United States
-            https://jobright.ai/jobs/info/6b11b19da7230599b17db60e?utm_campaign=Data%20Analysis&utm_source=1103
-
  67  [today]  Publicis Sapient — Analyst, Business Intelligence
             posted Dec 3, 2026 (date only)
             Philadelphia, PA, United States
             https://jobright.ai/jobs/info/6b1192972334ce8f253bf025?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [  23h]  neurohire.ai — Data Analyst
-            posted Dec 3, 2026, 2:20 PM EST
-            Remote in USA
-            https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/apply
-
- 67  [  23h]  neurohire.ai — Data Analyst (Master's)
-            posted Dec 3, 2026, 2:20 PM EST
-            Remote
-            https://go.vansh.nyc/1RD
