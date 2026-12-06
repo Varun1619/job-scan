@@ -1,76 +1,21 @@
-Top 15 of 25 — last 24h — Dec 5, 1:51 PM EST
+Top 4 of 4 — last 24h — Dec 6, 1:47 PM EST
 
- 72  [today]  PepsiCo — Analytics Platform Engineer
-            posted Dec 4, 2026 (date only)
-            New York, NY, United States
-            https://jobright.ai/jobs/info/6aa0083d500b01124c77670c?utm_campaign=Data%20Analysis&utm_source=1103
-
- 72  [  23h]  Cloudflare — Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)
-            posted Dec 4, 2026, 2:24 PM EST
-            Hybrid | H1B 126
-            https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801
-
- 72  [  23h]  Cloudflare — Data Engineer
-            posted Dec 4, 2026, 2:24 PM EST
-            Hybrid | H1B 126
-            https://boards.greenhouse.io/cloudflare/jobs/8055118?gh_jid=8055118
-
- 70  [today]  DISH TV — Data Analyst I
-            posted Dec 4, 2026 (date only)
-            Englewood, CO, United States
-            https://jobright.ai/jobs/info/6b131af21d0a5ca530b40963?utm_campaign=Data%20Analysis&utm_source=1103
-
- 70  [today]  Hughes — Data Analyst I
-            posted Dec 4, 2026 (date only)
-            Englewood, CO, United States
-            https://jobright.ai/jobs/info/6b1319b7593d8542eff54181?utm_campaign=Data%20Analysis&utm_source=1103
-
- 70  [today]  Navy Federal Credit Union — Summer Associate (Business Intelligence & Data Analytics)
-            posted Dec 4, 2026 (date only)
-            Pensacola, FL, United States
-            https://jobright.ai/jobs/info/6aa16840ef23570cae243ab8?utm_campaign=Data%20Analysis&utm_source=1103
-
- 70  [today]  EchoStar Corporation — Data Analyst I
-            posted Dec 4, 2026 (date only)
-            Englewood, CO, United States
-            https://jobright.ai/jobs/info/6b13b53f19a2251d9057e3d6?utm_campaign=Data%20Analysis&utm_source=1103
+ 70  [today]  TwinSpires — Junior Data Analyst
+            posted Dec 5, 2026 (date only)
+            Louisville, KY, United States
+            https://jobright.ai/jobs/info/6b15353ab9ba3f5e95300819?utm_campaign=Data%20Analysis&utm_source=1103
 
  67  [today]  SHI International Corp. — PubSec Contract Reporting Analyst
             posted Dec 5, 2026 (date only)
             Somerset, NJ, United States
             https://jobright.ai/jobs/info/6af77be4c7349029d70964da?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Structure USA — Data Analyst
-            posted Dec 4, 2026 (date only)
-            United States
-            https://jobright.ai/jobs/info/6b12a14dcb4e76ecee640763?utm_campaign=Data%20Analysis&utm_source=1103
+ 63  [today]  Knowesis Inc. — Data Scientist I
+            posted Dec 5, 2026 (date only)
+            Alexandria, VA, United States
+            https://jobright.ai/jobs/info/6b142af294d171c12f0e41de?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  UtiliSave LLC — Forensic Regulatory Data Analyst
-            posted Dec 4, 2026 (date only)
-            New York, NY, United States
-            https://jobright.ai/jobs/info/6a976edb246d697dcee05488?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  OmniCable — Reporting Analyst
-            posted Dec 4, 2026 (date only)
-            West Chester, PA, United States
-            https://jobright.ai/jobs/info/6b13646db9c61e97cf3cfe17?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  Tetra Tech — Data Analyst
-            posted Dec 4, 2026 (date only)
+ 61  [today]  American Enterprise Institute — (Senior) Data Analyst, Education Policy Studies
+            posted Dec 6, 2026 (date only)
             Washington, DC, United States
-            https://jobright.ai/jobs/info/6b131fc91d0a5ca530b40e75?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  Lockheed Martin — Data Analyst Asc - Early Career
-            posted Dec 4, 2026 (date only)
-            Fort Worth, TX, United States
-            https://jobright.ai/jobs/info/6b11d3eed9699dd7c0d8f1e6?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [  23h]  Cloudflare — Data Analyst
-            posted Dec 4, 2026, 2:24 PM EST
-            Hybrid | H1B 126
-            https://boards.greenhouse.io/cloudflare/jobs/8109620?gh_jid=8109620
-
- 66  [  23h]  Cloudflare — Senior Platform Engineer, Replicate
-            posted Dec 4, 2026, 2:24 PM EST
-            In-Office | H1B 126
-            https://boards.greenhouse.io/cloudflare/jobs/8406944?gh_jid=8406944
+            https://jobright.ai/jobs/info/6abe75a90e027c0f3b398df0?utm_campaign=Data%20Analysis&utm_source=1103
