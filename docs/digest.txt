@@ -1,9 +1,14 @@
-Top 15 of 28 — last 24h — Dec 8, 4:59 PM EST
+Top 15 of 39 — last 24h — Dec 8, 5:15 PM EST
 
  72  [today]  Tantalus Systems — Analytics Engineer
             posted Dec 8, 2026 (date only)
             Raleigh, NC, United States
             https://jobright.ai/jobs/info/6aff42ee72b9be3685290178?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 72  [   2h]  Elastic — Analytics Engineer, HR Analytics
+            posted Dec 8, 2026, 2:44 PM EST
+            United States | H1B 6
+            https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449
 
  72  [   4h]  Thorlabs — Analytics Engineer 1
             posted Dec 8, 2026, 12:32 PM EST
@@ -15,15 +20,15 @@ Top 15 of 28 — last 24h — Dec 8, 4:59 PM EST
             Chattanooga, TN, United States
             https://jobright.ai/jobs/info/6aff42ef1c42ea8f6b9fee07?utm_campaign=Data%20Analysis&utm_source=1103
 
- 70  [today]  TeleSolv Consulting — Junior Business Intelligence Analyst
-            posted Dec 8, 2026 (date only)
-            Philadelphia, PA, United States
-            https://jobright.ai/jobs/info/6afb7504c2bd7db01b881bfd?utm_campaign=Data%20Analysis&utm_source=1103
-
  70  [today]  CareFirst BlueCross BlueShield — Data Analyst Associate (Hybrid)
             posted Dec 8, 2026 (date only)
             Baltimore, MD, United States
             https://jobright.ai/jobs/info/6b181404d3076a5cf9a9f311?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 70  [today]  TeleSolv Consulting — Junior Business Intelligence Analyst
+            posted Dec 8, 2026 (date only)
+            Philadelphia, PA, United States
+            https://jobright.ai/jobs/info/6afb7504c2bd7db01b881bfd?utm_campaign=Data%20Analysis&utm_source=1103
 
  70  [today]  Armstrong World Industries — Data Analyst Jr. Job
             posted Dec 7, 2026 (date only)
@@ -69,8 +74,3 @@ Top 15 of 28 — last 24h — Dec 8, 4:59 PM EST
             posted Dec 7, 2026, 6:51 PM EST
             Lancaster, PA
             https://go.vansh.nyc/1Us
-
- 67  [today]  Planet Technologies — Data Analyst
-            posted Dec 8, 2026 (date only)
-            Washington, DC, United States
-            https://jobright.ai/jobs/info/6af739c83ba46d7b6c1644b8?utm_campaign=Data%20Analysis&utm_source=1103
