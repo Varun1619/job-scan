@@ -1,9 +1,29 @@
-Top 15 of 17 — last 24h — Dec 7, 7:23 PM EST
+Top 15 of 28 — last 24h — Dec 8, 4:59 PM EST
 
- 72  [  18h]  Vals AI — Platform Engineer
-            posted Dec 7, 2026, 1:10 AM EST
-            San Francisco, CA
-            https://go.vansh.nyc/1TR
+ 72  [today]  Tantalus Systems — Analytics Engineer
+            posted Dec 8, 2026 (date only)
+            Raleigh, NC, United States
+            https://jobright.ai/jobs/info/6aff42ee72b9be3685290178?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 72  [   4h]  Thorlabs — Analytics Engineer 1
+            posted Dec 8, 2026, 12:32 PM EST
+            Lafayette, CO, Newton, NJ
+            https://apply.workable.com/thorlabs/j/40BC2A67B2/apply
+
+ 72  [today]  Tantalus Systems — Analytics Engineer
+            posted Dec 7, 2026 (date only)
+            Chattanooga, TN, United States
+            https://jobright.ai/jobs/info/6aff42ef1c42ea8f6b9fee07?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 70  [today]  TeleSolv Consulting — Junior Business Intelligence Analyst
+            posted Dec 8, 2026 (date only)
+            Philadelphia, PA, United States
+            https://jobright.ai/jobs/info/6afb7504c2bd7db01b881bfd?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 70  [today]  CareFirst BlueCross BlueShield — Data Analyst Associate (Hybrid)
+            posted Dec 8, 2026 (date only)
+            Baltimore, MD, United States
+            https://jobright.ai/jobs/info/6b181404d3076a5cf9a9f311?utm_campaign=Data%20Analysis&utm_source=1103
 
  70  [today]  Armstrong World Industries — Data Analyst Jr. Job
             posted Dec 7, 2026 (date only)
@@ -30,47 +50,27 @@ Top 15 of 17 — last 24h — Dec 7, 7:23 PM EST
             El Segundo, CA, United States
             https://jobright.ai/jobs/info/6ab6b8be634ec6aa7c0d430a?utm_campaign=Data%20Analysis&utm_source=1103
 
+ 70  [today]  BMO — Data Analyst (New or Recent Graduate Opportunity) Immediate Start Date
+            posted Dec 7, 2026 (date only)
+            Chicago, IL, United States
+            https://jobright.ai/jobs/info/6b17060cde7588c096caef1e?utm_campaign=Data%20Analysis&utm_source=1103
+
  70  [today]  Goldbelt Professional Services — Data Analyst I (ERIB)
             posted Dec 7, 2026 (date only)
             United States
             https://jobright.ai/jobs/info/6b170842cdbb1ec8fa4aad31?utm_campaign=Data%20Analysis&utm_source=1103
 
- 70  [today]  Hyundai Translead — Associate Enterprise Process & Data Analyst
-            posted Dec 6, 2026 (date only)
-            San Diego, CA, United States
-            https://jobright.ai/jobs/info/6b173130846376c5e53c93ea?utm_campaign=Data%20Analysis&utm_source=1103
+ 70  [  22h]  Armstrong World Industries — Junior Data Analyst
+            posted Dec 7, 2026, 6:51 PM EST
+            Lancaster, PA
+            https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/?ats=successfactors
 
- 70  [today]  Navaide — Junior Data Analyst
-            posted Dec 6, 2026 (date only)
-            Washington, D.C., United States
-            https://jobright.ai/jobs/info/6b05f33f3e56157448ed2166?utm_campaign=Data%20Analysis&utm_source=1103
-
- 70  [today]  BMO — Data Analyst (New or Recent Graduate Opportunity) Immediate Start Date
-            posted Dec 6, 2026 (date only)
-            Chicago, IL, United States
-            https://jobright.ai/jobs/info/6b17060cde7588c096caef1e?utm_campaign=Data%20Analysis&utm_source=1103
+ 70  [  22h]  Armstrong World Industries — Junior Data Analyst
+            posted Dec 7, 2026, 6:51 PM EST
+            Lancaster, PA
+            https://go.vansh.nyc/1Us
 
  67  [today]  Planet Technologies — Data Analyst
-            posted Dec 7, 2026 (date only)
+            posted Dec 8, 2026 (date only)
             Washington, DC, United States
             https://jobright.ai/jobs/info/6af739c83ba46d7b6c1644b8?utm_campaign=Data%20Analysis&utm_source=1103
-
- 63  [today]  Pinao Consulting, LLC — Jr-Level Data Scientist
-            posted Dec 6, 2026 (date only)
-            Silver Spring, MD, United States
-            https://jobright.ai/jobs/info/6b16fe7ecdbb1ec8fa4aa70a?utm_campaign=Data%20Analysis&utm_source=1103
-
- 62  [  <1h]  MassMutual Ascend — AI Engineer
-            posted Dec 7, 2026, 6:25 PM EST
-            Boston, MA, Springfield, MA, NYC
-            https://massmutual.wd1.myworkdayjobs.com/MMCareers/job/Springfield-MA/AI-Engineer-Associate_R20724
-
- 62  [   5h]  Databricks — AI Engineer – Forward Deployed Engineering (AI FDE)
-            posted Dec 7, 2026, 1:25 PM EST
-            United States | H1B 385
-            https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002
-
- 61  [today]  American Enterprise Institute — (Senior) Data Analyst, Education Policy Studies
-            posted Dec 6, 2026 (date only)
-            Washington, DC, United States
-            https://jobright.ai/jobs/info/6abe75a90e027c0f3b398df0?utm_campaign=Data%20Analysis&utm_source=1103
