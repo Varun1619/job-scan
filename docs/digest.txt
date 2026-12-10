@@ -1,4 +1,4 @@
-Top 15 of 17 — last 24h — Dec 9, 7:59 PM EST
+Top 15 of 33 — last 24h — Dec 9, 8:21 PM EST
 
  72  [today]  Tantalus Systems — Analytics Engineer
             posted Dec 8, 2026 (date only)
@@ -40,6 +40,11 @@ Top 15 of 17 — last 24h — Dec 9, 7:59 PM EST
             Alaska, United States
             https://jobright.ai/jobs/info/6afce39f94232f5ac42d309c?utm_campaign=Data%20Analysis&utm_source=1103
 
+ 67  [   9h]  Cloudflare — Data Analyst, Data Intelligence & Analytics (DIA)
+            posted Dec 9, 2026, 11:14 AM EST
+            Hybrid | H1B 126
+            https://boards.greenhouse.io/cloudflare/jobs/8431131?gh_jid=8431131
+
  67  [today]  DeciBio — Life Science Data Analyst, DxBooks
             posted Dec 8, 2026 (date only)
             New York, NY, United States
@@ -50,12 +55,17 @@ Top 15 of 17 — last 24h — Dec 9, 7:59 PM EST
             McLean, VA, United States
             https://jobright.ai/jobs/info/6a8dc214d34f700f87fd5b02?utm_campaign=Data%20Analysis&utm_source=1103
 
+ 66  [   6h]  Axon — Sr Machine Learning Engineer II
+            posted Dec 9, 2026, 1:30 PM EST
+            Seattle, Washington, United States
+            https://job-boards.greenhouse.io/axon/jobs/7788918003
+
  63  [today]  Booz Allen Hamilton — University, Data Scientist
             posted Dec 9, 2026 (date only)
             Washington, DC, United States
             https://jobright.ai/jobs/info/6afca114e8a9612f4e0d9f1f?utm_campaign=Data%20Analysis&utm_source=1103
 
- 62  [   1h]  Qualcomm — Machine Learning Engineer - Model Optimization & Quantization - Machine Learning Engineering
+ 62  [   2h]  Qualcomm — Machine Learning Engineer - Model Optimization & Quantization - Machine Learning Engineering
             posted Dec 9, 2026, 6:12 PM EST
             Santa Clara, CA
             https://qualcomm.eightfold.ai/careers/job/446720702341
@@ -64,13 +74,3 @@ Top 15 of 17 — last 24h — Dec 9, 7:59 PM EST
             posted Dec 8, 2026 (date only)
             San Mateo, CA, United States
             https://corp.roblox.com
-
- 59  [today]  The Macritchie Group — Product Data Scientist
-            posted Dec 8, 2026 (date only)
-            Lafayette, CO, United States
-            https://jobright.ai/jobs/info/6b184b782577beec1bc15744?utm_campaign=Data%20Analysis&utm_source=1103
-
- 48  [  17h]  ByteDance — Software Engineer Graduate - GPU Resource Efficiency
-            posted Dec 9, 2026, 2:49 AM EST
-            San Jose, CA | H1B 1800
-            https://jobs.bytedance.com/en/position/7717152533458979125/detail
