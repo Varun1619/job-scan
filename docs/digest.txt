@@ -1,76 +1,26 @@
-Top 15 of 24 — last 24h — Dec 12, 9:08 PM EST
+Top 5 of 5 — last 24h — Dec 13, 9:03 PM EST
 
- 70  [today]  Duly Health and Care — Power BI Analyst I
-            posted Dec 11, 2026 (date only)
-            Downers Grove, IL, United States
-            https://jobright.ai/jobs/info/6b1c86c78765b02ed79b7bbf?utm_campaign=Data%20Analysis&utm_source=1103
-
- 70  [today]  Delaware Valley Floral Group — Junior BI Data Analyst
-            posted Dec 11, 2026 (date only)
-            Sewell, NJ, United States
-            https://jobright.ai/jobs/info/6b1c63e3be37db81c2bc7f60?utm_campaign=Data%20Analysis&utm_source=1103
-
- 70  [today]  DHL Supply Chain — Business Data Analyst I
-            posted Dec 11, 2026 (date only)
-            Huntsville, AL, United States
-            https://jobright.ai/jobs/info/6af4b9cacbd2ee75d155ca46?utm_campaign=Data%20Analysis&utm_source=1103
-
- 70  [today]  DHL Supply Chain — Business Data Analyst I
-            posted Dec 11, 2026 (date only)
-            Olive Branch, MS, United States
-            https://jobright.ai/jobs/info/6b1da6e0c556152b4092449f?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [today]  DRW — Data Analyst, Exploration
+            posted Dec 13, 2026 (date only)
+            Chicago, IL, United States
+            https://jobright.ai/jobs/info/6ad108423d3a5aa909b373db?utm_campaign=Data%20Analysis&utm_source=1103
 
  67  [today]  Lockton — Pharmacy Data Analyst
             posted Dec 12, 2026 (date only)
             Minneapolis, MN, United States
             https://jobright.ai/jobs/info/6ab63398d85922de20ce46dc?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Northwell Health — Data Analyst (Pharmacy)
-            posted Dec 11, 2026 (date only)
-            Manhasset, NY, United States
-            https://jobright.ai/jobs/info/6b1afd9433da2cbc90ec4a3c?utm_campaign=Data%20Analysis&utm_source=1103
+ 63  [today]  BAE Systems — Data Scientist Sr Prin II
+            posted Dec 12, 2026 (date only)
+            Virginia, United States
+            https://jobright.ai/jobs/info/6b0a0cec62c6023db3023760?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Midwest Express Clinic — Healthcare Data Analyst - Chicago
-            posted Dec 11, 2026 (date only)
+ 59  [today]  Point72 — Data Scientist, Proprietary Research
+            posted Dec 13, 2026 (date only)
+            New York, NY
+            https://jobright.ai/jobs/info/67842232892d69f5bd6249b9?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 59  [today]  Venmo — Data Scientist - Capital Risk, Stress Testing
+            posted Dec 12, 2026 (date only)
             Chicago, IL, United States
-            https://jobright.ai/jobs/info/6aff7082dd029d798066c1d6?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  NYC Department of Health and Mental Hygiene — Data Analyst
-            posted Dec 11, 2026 (date only)
-            Queens, NY, United States
-            https://jobright.ai/jobs/info/6b1c25b9be37db81c2bc69e9?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  CharterUP — Data Analyst
-            posted Dec 11, 2026 (date only)
-            Atlanta, GA, United States
-            https://jobright.ai/jobs/info/6ae259de6679108488c4a51d?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  The City University of New York — Business Data and Reporting Analyst (Provisional)
-            posted Dec 11, 2026 (date only)
-            New York, NY, United States
-            https://jobright.ai/jobs/info/6b1be3c22e69ff207dfb9827?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  California Correctional Health Care Services — Employer Data Analyst
-            posted Dec 11, 2026 (date only)
-            Rancho Cordova, CA, United States
-            https://jobright.ai/jobs/info/6b1c4473be37db81c2bc75f8?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  Tower Research Capital — Data Analyst
-            posted Dec 11, 2026 (date only)
-            New York, NY, United States
-            https://jobright.ai/jobs/info/6ab2983a1508734c1530a76b?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  Coalition for Responsible Community Development — Data and Reporting Analyst
-            posted Dec 11, 2026 (date only)
-            Los Angeles, CA, United States
-            https://jobright.ai/jobs/info/6b1c709475a7562d0085cf00?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  Protiviti — Legal Data Analyst
-            posted Dec 11, 2026 (date only)
-            Houston, TX, United States
-            https://jobright.ai/jobs/info/6aff64b672b9be3685291565?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  NYU Langone Health — Data Analyst - Vendor Management - Locations
-            posted Dec 11, 2026 (date only)
-            New York, NY, United States
-            https://jobright.ai/jobs/info/6b1c463e90b92e4d0cd56b80?utm_campaign=Data%20Analysis&utm_source=1103
+            https://jobright.ai/jobs/info/6aaa413223b7fdf74007a362?utm_campaign=Data%20Analysis&utm_source=1103
