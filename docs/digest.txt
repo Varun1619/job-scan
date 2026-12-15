@@ -1,39 +1,49 @@
-Top 15 of 18 — last 24h — Dec 15, 2:49 AM EST
+Top 15 of 24 — last 24h — Dec 15, 3:22 AM EST
 
  72  [today]  Tantalus Systems — Analytics Engineer
             posted Dec 14, 2026 (date only)
             Chattanooga, TN, United States
             https://jobright.ai/jobs/info/6aeb648982f0ac07744392d4?utm_campaign=Data%20Analysis&utm_source=1103
 
- 72  [   7h]  Pekin Insurance — Data Engineer 1
+ 72  [   8h]  Pekin Insurance — Data Engineer 1
             posted Dec 14, 2026, 6:54 PM EST
             Pekin, IL
             https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a
-
- 70  [today]  Sony Electronics — Associate Data Analyst
-            posted Dec 14, 2026 (date only)
-            San Diego, CA, United States
-            https://jobright.ai/jobs/info/6b2063c0b60c288f0739cc64?utm_campaign=Data%20Analysis&utm_source=1103
 
  70  [today]  Providence Health & Services — Associate Business Data Analyst - Population Health
             posted Dec 14, 2026 (date only)
             Anaheim, CA, United States
             https://jobright.ai/jobs/info/6b2059c2b60c288f0739c949?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Camarena Health — Data Analyst
+ 70  [today]  Sony Electronics — Associate Data Analyst
             posted Dec 14, 2026 (date only)
-            Madera, CA, United States
-            https://jobright.ai/jobs/info/6b203eb222255db1d5b2a8ea?utm_campaign=Data%20Analysis&utm_source=1103
+            San Diego, CA, United States
+            https://jobright.ai/jobs/info/6b2063c0b60c288f0739cc64?utm_campaign=Data%20Analysis&utm_source=1103
 
  67  [today]  Empire Cat — Data Analyst
             posted Dec 14, 2026 (date only)
             Mesa, AZ, United States
             https://jobright.ai/jobs/info/6b202450999440b862fdad1f?utm_campaign=Data%20Analysis&utm_source=1103
 
- 62  [   7h]  Ryan — Full Stack AI Engineer
+ 67  [today]  Camarena Health — Data Analyst
+            posted Dec 14, 2026 (date only)
+            Madera, CA, United States
+            https://jobright.ai/jobs/info/6b203eb222255db1d5b2a8ea?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 66  [   6h]  Mozilla — Senior Data Engineer
+            posted Dec 14, 2026, 8:28 PM EST
+            Remote US
+            https://job-boards.greenhouse.io/mozilla/jobs/8180982
+
+ 62  [   8h]  Ryan — Full Stack AI Engineer
             posted Dec 14, 2026, 6:54 PM EST
             Washington, Houston, TX, Plano, TX, Atlanta, GA
             https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1
+
+ 62  [  10h]  Databricks — AI Engineer – Forward Deployed Engineering (AI FDE)
+            posted Dec 14, 2026, 4:42 PM EST
+            United States | H1B 385
+            https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002
 
  59  [today]  PayPal — Data Scientist
             posted Dec 14, 2026 (date only)
@@ -50,27 +60,17 @@ Top 15 of 18 — last 24h — Dec 15, 2:49 AM EST
             San Jose, CA, United States | H1B 1197
             https://jobright.ai/jobs/info/6b0f59fc1878ab7c820351a7?utm_campaign=Data%20Analysis&utm_source=1103
 
- 48  [   4h]  Celestica — Software Engineer Graduate Development Program - Software
-            posted Dec 14, 2026, 9:54 PM EST
-            Austin, TX
-            https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors
+ 56  [  15h]  Rubrik — Senior Machine Learning Engineer
+            posted Dec 14, 2026, 11:24 AM EST
+            Palo Alto, CA
+            https://www.rubrik.com/company/careers/departments/job.7942501?gh_jid=7942501
 
- 48  [   4h]  Celestica — New Grad 2027: Software Engineer
+ 56  [  15h]  Rubrik — Senior AI Engineer, Agentic Systems
+            posted Dec 14, 2026, 11:24 AM EST
+            Palo Alto, CA
+            https://www.rubrik.com/company/careers/departments/job.8274601?gh_jid=8274601
+
+ 48  [   5h]  Celestica — New Grad 2027: Software Engineer
             posted Dec 14, 2026, 9:54 PM EST
             Austin, TX
             https://go.vansh.nyc/20Y
-
- 48  [   7h]  Capgemini — Junior AI-Native Software Engineer
-            posted Dec 14, 2026, 7:07 PM EST
-            NYC, Atlanta, GA
-            https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors
-
- 48  [   7h]  Capgemini — Junior AI-Native Software Engineer
-            posted Dec 14, 2026, 7:07 PM EST
-            New York, NY, Atlanta, GA
-            https://go.vansh.nyc/20H
-
- 48  [  12h]  Wolverine Trading — Entry Level C++ Software Engineer
-            posted Dec 14, 2026, 2:07 PM EST
-            Chicago, IL
-            https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7?ats=pinpointhq
