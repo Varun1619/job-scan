@@ -1,15 +1,15 @@
 {
- "run_id": "20261214T0203",
+ "run_id": "20261215T0749",
  "source": "repos",
- "new": 0,
+ "new": 40,
  "attempted": 4,
  "succeeded": 4,
  "failed": 0,
  "success_rate": 1.0,
  "per_company": {
-  "SimplifyJobs/New-Grad-Positions": "ok:2060",
-  "vanshb03/New-Grad-2026": "ok:908",
-  "jobright-ai/Data-Analysis-New-Grad": "ok:274",
+  "SimplifyJobs/New-Grad-Positions": "ok:2079",
+  "vanshb03/New-Grad-2026": "ok:914",
+  "jobright-ai/Data-Analysis-New-Grad": "ok:255",
   "speedyapply/2026-SWE-College-Jobs": "ok:88"
  }
 }

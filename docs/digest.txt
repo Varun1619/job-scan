@@ -1,26 +1,76 @@
-Top 5 of 5 — last 24h — Dec 13, 9:03 PM EST
+Top 15 of 18 — last 24h — Dec 15, 2:49 AM EST
 
- 67  [today]  DRW — Data Analyst, Exploration
-            posted Dec 13, 2026 (date only)
-            Chicago, IL, United States
-            https://jobright.ai/jobs/info/6ad108423d3a5aa909b373db?utm_campaign=Data%20Analysis&utm_source=1103
+ 72  [today]  Tantalus Systems — Analytics Engineer
+            posted Dec 14, 2026 (date only)
+            Chattanooga, TN, United States
+            https://jobright.ai/jobs/info/6aeb648982f0ac07744392d4?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Lockton — Pharmacy Data Analyst
-            posted Dec 12, 2026 (date only)
-            Minneapolis, MN, United States
-            https://jobright.ai/jobs/info/6ab63398d85922de20ce46dc?utm_campaign=Data%20Analysis&utm_source=1103
+ 72  [   7h]  Pekin Insurance — Data Engineer 1
+            posted Dec 14, 2026, 6:54 PM EST
+            Pekin, IL
+            https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a
 
- 63  [today]  BAE Systems — Data Scientist Sr Prin II
-            posted Dec 12, 2026 (date only)
-            Virginia, United States
-            https://jobright.ai/jobs/info/6b0a0cec62c6023db3023760?utm_campaign=Data%20Analysis&utm_source=1103
+ 70  [today]  Sony Electronics — Associate Data Analyst
+            posted Dec 14, 2026 (date only)
+            San Diego, CA, United States
+            https://jobright.ai/jobs/info/6b2063c0b60c288f0739cc64?utm_campaign=Data%20Analysis&utm_source=1103
 
- 59  [today]  Point72 — Data Scientist, Proprietary Research
-            posted Dec 13, 2026 (date only)
-            New York, NY
-            https://jobright.ai/jobs/info/67842232892d69f5bd6249b9?utm_campaign=Data%20Analysis&utm_source=1103
+ 70  [today]  Providence Health & Services — Associate Business Data Analyst - Population Health
+            posted Dec 14, 2026 (date only)
+            Anaheim, CA, United States
+            https://jobright.ai/jobs/info/6b2059c2b60c288f0739c949?utm_campaign=Data%20Analysis&utm_source=1103
 
- 59  [today]  Venmo — Data Scientist - Capital Risk, Stress Testing
-            posted Dec 12, 2026 (date only)
-            Chicago, IL, United States
-            https://jobright.ai/jobs/info/6aaa413223b7fdf74007a362?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [today]  Camarena Health — Data Analyst
+            posted Dec 14, 2026 (date only)
+            Madera, CA, United States
+            https://jobright.ai/jobs/info/6b203eb222255db1d5b2a8ea?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 67  [today]  Empire Cat — Data Analyst
+            posted Dec 14, 2026 (date only)
+            Mesa, AZ, United States
+            https://jobright.ai/jobs/info/6b202450999440b862fdad1f?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 62  [   7h]  Ryan — Full Stack AI Engineer
+            posted Dec 14, 2026, 6:54 PM EST
+            Washington, Houston, TX, Plano, TX, Atlanta, GA
+            https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1
+
+ 59  [today]  PayPal — Data Scientist
+            posted Dec 14, 2026 (date only)
+            Chicago, IL, United States | H1B 1197
+            https://jobright.ai/jobs/info/6b0df48b4ecd54c2a7ecc809?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 59  [today]  Roblox — [[2027] Data Scientist - PhD Early Career - Safety](https://jobright.ai/jobs/info/6afb929a06c0aac84dd972b2?utm_campaign=Data%20Analysis&utm_source=1103)
+            posted Dec 14, 2026 (date only)
+            San Mateo, CA, United States
+            https://corp.roblox.com
+
+ 59  [today]  PayPal — Data Scientist
+            posted Dec 14, 2026 (date only)
+            San Jose, CA, United States | H1B 1197
+            https://jobright.ai/jobs/info/6b0f59fc1878ab7c820351a7?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 48  [   4h]  Celestica — Software Engineer Graduate Development Program - Software
+            posted Dec 14, 2026, 9:54 PM EST
+            Austin, TX
+            https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors
+
+ 48  [   4h]  Celestica — New Grad 2027: Software Engineer
+            posted Dec 14, 2026, 9:54 PM EST
+            Austin, TX
+            https://go.vansh.nyc/20Y
+
+ 48  [   7h]  Capgemini — Junior AI-Native Software Engineer
+            posted Dec 14, 2026, 7:07 PM EST
+            NYC, Atlanta, GA
+            https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors
+
+ 48  [   7h]  Capgemini — Junior AI-Native Software Engineer
+            posted Dec 14, 2026, 7:07 PM EST
+            New York, NY, Atlanta, GA
+            https://go.vansh.nyc/20H
+
+ 48  [  12h]  Wolverine Trading — Entry Level C++ Software Engineer
+            posted Dec 14, 2026, 2:07 PM EST
+            Chicago, IL
+            https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7?ats=pinpointhq
