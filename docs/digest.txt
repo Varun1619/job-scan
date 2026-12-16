@@ -1,4 +1,9 @@
-Top 15 of 31 — last 24h — Dec 15, 11:48 PM EST
+Top 15 of 37 — last 24h — Dec 15, 11:58 PM EST
+
+ 72  [   6h]  Stripe — Analytics Engineer
+            posted Dec 15, 2026, 5:31 PM EST
+            New York or San Francisco | H1B 219
+            https://stripe.com/jobs/search?gh_jid=8430938
 
  72  [today]  Tantalus Systems — Analytics Engineer
             posted Dec 14, 2026 (date only)
@@ -10,25 +15,30 @@ Top 15 of 31 — last 24h — Dec 15, 11:48 PM EST
             Rincon, GA, United States
             https://jobright.ai/jobs/info/6abc7c88fbb3359bcc7d20e3?utm_campaign=Data%20Analysis&utm_source=1103
 
- 70  [today]  Gupta Media — Data Analyst I
+ 70  [today]  Ukpeaġvik Iñupiat Corporation — Data Analyst, Junior
             posted Dec 15, 2026 (date only)
-            Boston, MA, United States
-            https://jobright.ai/jobs/info/6ad908dfe4b94611ab852376?utm_campaign=Data%20Analysis&utm_source=1103
-
- 70  [today]  ENGIE North America Inc. — Data Analyst I
-            posted Dec 15, 2026 (date only)
-            Iowa City, IA, United States
-            https://jobright.ai/jobs/info/6b21e8b83313803f20582157?utm_campaign=Data%20Analysis&utm_source=1103
+            Andrews, MD, United States
+            https://jobright.ai/jobs/info/6b217bb21622c669628faef3?utm_campaign=Data%20Analysis&utm_source=1103
 
  70  [today]  California Correctional Health Care Services — RESEARCH DATA ANALYST II
             posted Dec 15, 2026 (date only)
             Sacramento County, United States
             https://jobright.ai/jobs/info/6b21a6a73313803f2057fb29?utm_campaign=Data%20Analysis&utm_source=1103
 
- 70  [today]  Ukpeaġvik Iñupiat Corporation — Data Analyst, Junior
+ 70  [today]  ENGIE North America Inc. — Data Analyst I
             posted Dec 15, 2026 (date only)
-            Andrews, MD, United States
-            https://jobright.ai/jobs/info/6b217bb21622c669628faef3?utm_campaign=Data%20Analysis&utm_source=1103
+            Iowa City, IA, United States
+            https://jobright.ai/jobs/info/6b21e8b83313803f20582157?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 70  [today]  Gupta Media — Data Analyst I
+            posted Dec 15, 2026 (date only)
+            Boston, MA, United States
+            https://jobright.ai/jobs/info/6ad908dfe4b94611ab852376?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 70  [today]  Nelnet — Data Analyst I - Consumer Loan Analytics
+            posted Dec 14, 2026 (date only)
+            Lincoln, NE, United States
+            https://jobright.ai/jobs/info/6b21b0c5f16ddea9fb4c1c6a?utm_campaign=Data%20Analysis&utm_source=1103
 
  70  [today]  AIS (Applied Information Sciences) — Associate Data Analyst
             posted Dec 14, 2026 (date only)
@@ -45,15 +55,15 @@ Top 15 of 31 — last 24h — Dec 15, 11:48 PM EST
             San Diego, CA, United States
             https://jobright.ai/jobs/info/6b2063c0b60c288f0739cc64?utm_campaign=Data%20Analysis&utm_source=1103
 
- 70  [today]  Nelnet — Data Analyst I - Consumer Loan Analytics
-            posted Dec 14, 2026 (date only)
-            Lincoln, NE, United States
-            https://jobright.ai/jobs/info/6b21b0c5f16ddea9fb4c1c6a?utm_campaign=Data%20Analysis&utm_source=1103
-
  70  [today]  ENGIE — Data Analyst I
             posted Dec 14, 2026 (date only)
             Iowa City, IA, United States
             https://jobright.ai/jobs/info/6b21de353e9ec7da8310eff9?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 67  [today]  Women Empowered For Succes (WES) — Business Data and Reporting Analyst (Provisional)
+            posted Dec 15, 2026 (date only)
+            New York, NY, United States
+            https://jobright.ai/jobs/info/6b21cc213e9ec7da8310e693?utm_campaign=Data%20Analysis&utm_source=1103
 
  67  [today]  State of Ohio — Healthcare Data Analyst - PN 20099219 (Health Services Policy Analyst)
             posted Dec 15, 2026 (date only)
@@ -64,13 +74,3 @@ Top 15 of 31 — last 24h — Dec 15, 11:48 PM EST
             posted Dec 15, 2026 (date only)
             Jersey City, NJ, United States
             https://jobright.ai/jobs/info/6aed77afa2661405dc2cad52?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  Women Empowered For Succes (WES) — Business Data and Reporting Analyst (Provisional)
-            posted Dec 15, 2026 (date only)
-            New York, NY, United States
-            https://jobright.ai/jobs/info/6b21cc213e9ec7da8310e693?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  Empire Cat — Data Analyst
-            posted Dec 14, 2026 (date only)
-            Mesa, AZ, United States
-            https://jobright.ai/jobs/info/6b202450999440b862fdad1f?utm_campaign=Data%20Analysis&utm_source=1103
