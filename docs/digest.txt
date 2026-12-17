@@ -1,6 +1,6 @@
-Top 15 of 20 — last 24h — Dec 17, 11:45 AM EST
+Top 15 of 31 — last 24h — Dec 17, 12:08 PM EST
 
- 75  [  16h]  SDI Presence — Junior Data Engineer
+ 75  [  17h]  SDI Presence — Junior Data Engineer
             posted Dec 16, 2026, 6:45 PM EST
             United States
             https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false
@@ -25,6 +25,11 @@ Top 15 of 20 — last 24h — Dec 17, 11:45 AM EST
             Denver, CO, United States
             https://jobright.ai/jobs/info/6b22c296714c4b0694cee11d?utm_campaign=Data%20Analysis&utm_source=1103
 
+ 67  [today]  Strive Health Solutions, Inc. — Data Analyst
+            posted Dec 16, 2026 (date only)
+            Denver, CO, United States
+            https://jobright.ai/jobs/info/6b23536121619f0a4a4292db?utm_campaign=Data%20Analysis&utm_source=1103
+
  67  [today]  Tower Research Capital — Data Analyst
             posted Dec 16, 2026 (date only)
             New York, NY, United States
@@ -35,25 +40,25 @@ Top 15 of 20 — last 24h — Dec 17, 11:45 AM EST
             Port Washington, NY, United States
             https://jobright.ai/jobs/info/6b061d7b460ce5352ae3e5ac?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Strive Health Solutions, Inc. — Data Analyst
-            posted Dec 16, 2026 (date only)
-            Denver, CO, United States
-            https://jobright.ai/jobs/info/6b23536121619f0a4a4292db?utm_campaign=Data%20Analysis&utm_source=1103
+ 66  [   1h]  Axon — Sr Machine Learning Engineer II
+            posted Dec 17, 2026, 10:42 AM EST
+            Seattle, Washington, United States
+            https://job-boards.greenhouse.io/axon/jobs/7788918003
 
  66  [  17h]  Red Hawk Technologies — AI Engineer Entry Level
             posted Dec 16, 2026, 6:21 PM EST
             Remote in USA
             https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level
 
- 63  [today]  Cedars-Sinai — Research Associate Data Scientist - Levy Lab - Digital Pathology
-            posted Dec 17, 2026 (date only)
-            West Hollywood, CA, United States
-            https://jobright.ai/jobs/info/6b05e4733e56157448ed1826?utm_campaign=Data%20Analysis&utm_source=1103
-
  63  [today]  Booz Allen Hamilton — Data Scientist, Junior
             posted Dec 17, 2026 (date only)
             San Diego, CA, United States
             https://jobright.ai/jobs/info/6b23aad24f423626a8649f45?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 63  [today]  Cedars-Sinai — Research Associate Data Scientist - Levy Lab - Digital Pathology
+            posted Dec 17, 2026 (date only)
+            West Hollywood, CA, United States
+            https://jobright.ai/jobs/info/6b05e4733e56157448ed1826?utm_campaign=Data%20Analysis&utm_source=1103
 
  63  [today]  Leaf Home — Data Scientist I
             posted Dec 16, 2026 (date only)
@@ -69,8 +74,3 @@ Top 15 of 20 — last 24h — Dec 17, 11:45 AM EST
             posted Dec 16, 2026, 2:14 PM EST
             Remote in USA
             https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply
-
- 62  [  21h]  neurohire.ai — AI & ML Engineer (Master's)
-            posted Dec 16, 2026, 2:14 PM EST
-            Remote
-            https://go.vansh.nyc/22R
