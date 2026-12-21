@@ -1,11 +1,11 @@
-Top 13 of 13 — last 24h — Dec 21, 2:52 PM EST
+Top 15 of 15 — last 24h — Dec 21, 3:07 PM EST
 
- 75  [   3h]  Greenwood Village South — Data Engineering Associate
+ 75  [   4h]  Greenwood Village South — Data Engineering Associate
             posted Dec 21, 2026, 10:57 AM EST
             Des Moines, IA
             https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985
 
- 75  [  19h]  Elliott Davis — Associate Data Engineer
+ 75  [  20h]  Elliott Davis — Associate Data Engineer
             posted Dec 20, 2026, 7:00 PM EST
             Nashville, TN, Remote in USA, Raleigh, NC, Greenville, SC, Charlotte, NC, Charleston, SC, Chattanooga, TN, Columbia, SC
             https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237
@@ -15,20 +15,20 @@ Top 13 of 13 — last 24h — Dec 21, 2:52 PM EST
             San Francisco, CA, United States
             https://jobright.ai/jobs/info/6b0cca5035efce80a22a4d86?utm_campaign=Data%20Analysis&utm_source=1103
 
- 72  [  19h]  State of Georgia — Data Engineer 1
+ 72  [  20h]  State of Georgia — Data Engineer 1
             posted Dec 20, 2026, 7:00 PM EST
             Atlanta, GA
             https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528
-
- 67  [today]  Z5 Inventory — Healthcare Inventory Data Analyst
-            posted Dec 21, 2026 (date only)
-            Texas, United States
-            https://jobright.ai/jobs/info/6b296ee1095adb918529166a?utm_campaign=Data%20Analysis&utm_source=1103
 
  67  [today]  SMX — Data Analyst (5918)
             posted Dec 21, 2026 (date only)
             Quantico, VA, United States
             https://jobright.ai/jobs/info/6b2946158adab3bec5614177?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 67  [today]  Z5 Inventory — Healthcare Inventory Data Analyst
+            posted Dec 21, 2026 (date only)
+            Texas, United States
+            https://jobright.ai/jobs/info/6b296ee1095adb918529166a?utm_campaign=Data%20Analysis&utm_source=1103
 
  67  [today]  PURIS — Business Intelligence Developer
             posted Dec 21, 2026 (date only)
@@ -40,11 +40,6 @@ Top 13 of 13 — last 24h — Dec 21, 2:52 PM EST
             Minneapolis, MN
             https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656
 
- 67  [  24h]  FirstEnergy — Data Analyst 1/2 - Supply Chain Analytics
-            posted Dec 20, 2026, 2:50 PM EST
-            Akron, OH
-            https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/106286
-
  63  [today]  TikTok — Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)
             posted Dec 20, 2026 (date only)
             San Jose, CA, United States | H1B 1800
@@ -55,12 +50,27 @@ Top 13 of 13 — last 24h — Dec 21, 2:52 PM EST
             McLean, VA, United States
             https://jobright.ai/jobs/info/6b2939758adab3bec5613c56?utm_campaign=Data%20Analysis&utm_source=1103
 
+ 62  [  11h]  Databricks — AI Engineer – Forward Deployed Engineering (AI FDE)
+            posted Dec 21, 2026, 3:48 AM EST
+            United States | H1B 385
+            https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002
+
  59  [today]  Guidehouse — Data Scientist
             posted Dec 20, 2026 (date only)
             Bethesda, MD, United States
             https://jobright.ai/jobs/info/6aaaeb6f76707040fb08313e?utm_campaign=Data%20Analysis&utm_source=1103
 
- 48  [  19h]  RTX — Software Engineer New Grad
+ 56  [   2h]  GitLab — Senior Applied AI Engineer, Enterprise AI
+            posted Dec 21, 2026, 12:32 PM EST
+            Remote, United States
+            https://job-boards.greenhouse.io/gitlab/jobs/8556658002
+
+ 53  [   2h]  GitLab — Senior Data Scientist, Enterprise Analytics
+            posted Dec 21, 2026, 12:32 PM EST
+            Remote, Canada; Remote, United States
+            https://job-boards.greenhouse.io/gitlab/jobs/8922013002
+
+ 48  [  20h]  RTX — Software Engineer New Grad
             posted Dec 20, 2026, 7:00 PM EST
             Annapolis, MD
             https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343
