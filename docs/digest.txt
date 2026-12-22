@@ -1,4 +1,4 @@
-Top 15 of 23 — last 24h — Dec 22, 12:37 PM EST
+Top 15 of 27 — last 24h — Dec 22, 12:53 PM EST
 
  75  [  21h]  CapTech Consulting — Data Engineering Associate Consultant
             posted Dec 21, 2026, 2:54 PM EST
@@ -10,15 +10,15 @@ Top 15 of 23 — last 24h — Dec 22, 12:37 PM EST
             San Francisco, CA, United States
             https://jobright.ai/jobs/info/6b0cca5035efce80a22a4d86?utm_campaign=Data%20Analysis&utm_source=1103
 
- 70  [today]  United Mailing Services — Entry-Level Data Analyst
-            posted Dec 22, 2026 (date only)
-            Brookfield, WI, United States
-            https://jobright.ai/jobs/info/6b2aa75f0ca95bbbff87c458?utm_campaign=Data%20Analysis&utm_source=1103
-
  70  [today]  ALLETE — Load Forecasting and Data Analyst I
             posted Dec 22, 2026 (date only)
             Duluth, MN, United States
             https://jobright.ai/jobs/info/6b2a8be50ca95bbbff87b6db?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 70  [today]  United Mailing Services — Entry-Level Data Analyst
+            posted Dec 22, 2026 (date only)
+            Brookfield, WI, United States
+            https://jobright.ai/jobs/info/6b2aa75f0ca95bbbff87c458?utm_campaign=Data%20Analysis&utm_source=1103
 
  70  [today]  EmergenceTek Group Inc. — Junior Data Analyst
             posted Dec 22, 2026 (date only)
@@ -40,25 +40,25 @@ Top 15 of 23 — last 24h — Dec 22, 12:37 PM EST
             Salt Lake City, UT, United States
             https://jobright.ai/jobs/info/6b2a090db389ac6326ad1320?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  SMX — Data Analyst (5918)
-            posted Dec 21, 2026 (date only)
-            Quantico, VA, United States
-            https://jobright.ai/jobs/info/6b2946158adab3bec5614177?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  PURIS — Business Intelligence Developer
-            posted Dec 21, 2026 (date only)
-            Minneapolis, MN, United States
-            https://jobright.ai/jobs/info/6b296c2c6b78cb63837116a5?utm_campaign=Data%20Analysis&utm_source=1103
-
  67  [today]  Department of Finance — Data Analyst
             posted Dec 21, 2026 (date only)
             New York, NY, United States
             https://jobright.ai/jobs/info/6b2a7eca2c400b47be4a0e90?utm_campaign=Data%20Analysis&utm_source=1103
 
+ 67  [today]  SMX — Data Analyst (5918)
+            posted Dec 21, 2026 (date only)
+            Quantico, VA, United States
+            https://jobright.ai/jobs/info/6b2946158adab3bec5614177?utm_campaign=Data%20Analysis&utm_source=1103
+
  67  [today]  Verisk — Data Analyst - Commercial Property Insurance Programs
             posted Dec 21, 2026 (date only)
             Jersey City, NJ, United States
             https://jobright.ai/jobs/info/6b299a8e8c05d77f41272e0c?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 67  [today]  PURIS — Business Intelligence Developer
+            posted Dec 21, 2026 (date only)
+            Minneapolis, MN, United States
+            https://jobright.ai/jobs/info/6b296c2c6b78cb63837116a5?utm_campaign=Data%20Analysis&utm_source=1103
 
  67  [  17h]  Verisk — Data Analyst - Commercial Property Insurance Programs
             posted Dec 21, 2026, 7:09 PM EST
