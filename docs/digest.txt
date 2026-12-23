@@ -1,24 +1,29 @@
-Top 15 of 26 — last 24h — Dec 23, 12:28 PM EST
+Top 15 of 27 — last 24h — Dec 23, 12:47 PM EST
 
- 72  [   1h]  Consumer Direct Care Network — IT Data Engineer 1
+ 72  [   2h]  Consumer Direct Care Network — IT Data Engineer 1
             posted Dec 23, 2026, 10:40 AM EST
             Remote in USA
             https://cdcn.avature.net/careers/JobDetail/10148
 
- 72  [   6h]  Aflac — IT Data Engineer 1 - AI/LLM
+ 72  [   7h]  Aflac — IT Data Engineer 1 - AI/LLM
             posted Dec 23, 2026, 5:35 AM EST
             Remote in USA, United States
             https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors
 
- 70  [today]  DHL Supply Chain — Business Data Analyst I
-            posted Dec 23, 2026 (date only)
-            Atlanta, GA, United States
-            https://jobright.ai/jobs/info/6b2bccd77906d2159fe46931?utm_campaign=Data%20Analysis&utm_source=1103
+ 72  [  19h]  Gusto — Client Platform Engineer
+            posted Dec 22, 2026, 5:16 PM EST
+            Denver, CO - Hybrid
+            https://job-boards.greenhouse.io/gusto/jobs/8193619
 
  70  [today]  DHL Supply Chain — Business Data Analyst I
             posted Dec 23, 2026 (date only)
             Newville, Pennsylvania, United States
             https://jobright.ai/jobs/info/6b25648d095adb918528486e?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 70  [today]  DHL Supply Chain — Business Data Analyst I
+            posted Dec 23, 2026 (date only)
+            Atlanta, GA, United States
+            https://jobright.ai/jobs/info/6b2bccd77906d2159fe46931?utm_campaign=Data%20Analysis&utm_source=1103
 
  70  [today]  ALLETE — Load Forecasting and Data Analyst I
             posted Dec 22, 2026 (date only)
@@ -30,20 +35,30 @@ Top 15 of 26 — last 24h — Dec 23, 12:28 PM EST
             United States
             https://jobright.ai/jobs/info/6b2a8aac2c400b47be4a11bc?utm_campaign=Data%20Analysis&utm_source=1103
 
- 70  [today]  United Mailing Services — Entry-Level Data Analyst
-            posted Dec 22, 2026 (date only)
-            Brookfield, WI, United States
-            https://jobright.ai/jobs/info/6b2aa75f0ca95bbbff87c458?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [today]  StepStone Group — Data Analyst
+            posted Dec 23, 2026 (date only)
+            La Jolla, CA, United States
+            https://jobright.ai/jobs/info/6b18670b125a56f8b6ca2d92?utm_campaign=Data%20Analysis&utm_source=1103
 
  67  [today]  Remex, Inc. — Data Analyst
             posted Dec 23, 2026 (date only)
             Princeton, NJ 08540
             https://jobright.ai/jobs/info/68d6eb0b894705799a2eebc7?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  StepStone Group — Data Analyst
-            posted Dec 23, 2026 (date only)
-            La Jolla, CA, United States
-            https://jobright.ai/jobs/info/6b18670b125a56f8b6ca2d92?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [today]  UtiliSave LLC — Forensic Regulatory Data Analyst
+            posted Dec 22, 2026 (date only)
+            New York, NY, United States
+            https://jobright.ai/jobs/info/6b2b17610ca95bbbff87fab6?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 67  [today]  Wayne State University — Research Data Analyst, Institute of Gerontology
+            posted Dec 22, 2026 (date only)
+            Detroit, MI, United States
+            https://jobright.ai/jobs/info/6b2af4eefa9450e2fd07d684?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 67  [today]  NYC Department of Finance — Data Analyst
+            posted Dec 22, 2026 (date only)
+            Manhattan, NY, United States
+            https://jobright.ai/jobs/info/6b2aea0d82ee6486b0b546c7?utm_campaign=Data%20Analysis&utm_source=1103
 
  67  [today]  NYC Department of Health and Mental Hygiene — Data Analyst
             posted Dec 22, 2026 (date only)
@@ -54,21 +69,6 @@ Top 15 of 26 — last 24h — Dec 23, 12:28 PM EST
             posted Dec 22, 2026 (date only)
             Salt Lake City, UT, United States
             https://jobright.ai/jobs/info/6b2a090db389ac6326ad1320?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  Wayne State University — Research Data Analyst, Institute of Gerontology
-            posted Dec 22, 2026 (date only)
-            Detroit, MI, United States
-            https://jobright.ai/jobs/info/6b2af4eefa9450e2fd07d684?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  UtiliSave LLC — Forensic Regulatory Data Analyst
-            posted Dec 22, 2026 (date only)
-            New York, NY, United States
-            https://jobright.ai/jobs/info/6b2b17610ca95bbbff87fab6?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [today]  NYC Department of Finance — Data Analyst
-            posted Dec 22, 2026 (date only)
-            Manhattan, NY, United States
-            https://jobright.ai/jobs/info/6b2aea0d82ee6486b0b546c7?utm_campaign=Data%20Analysis&utm_source=1103
 
  67  [  18h]  Medicus Economics — Early-Career Health Data Analyst Using R
             posted Dec 22, 2026, 6:28 PM EST
