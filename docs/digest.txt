@@ -1,76 +1,76 @@
-Top 15 of 16 — last 24h — Dec 25, 12:31 PM EST
+Top 15 of 25 — last 24h — Dec 26, 11:31 AM EST
+
+ 75  [  <1h]  United Wheels — Junior Data Engineer
+            posted Dec 26, 2026, 10:41 AM EST
+            Miamisburg, OH
+            https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981
 
  75  [today]  Zoro.com — Web Analytics Engineer I
             posted Dec 25, 2026 (date only)
             Chicago, IL, United States
             https://jobright.ai/jobs/info/6b1193eb3e3468f6f3db7cea?utm_campaign=Data%20Analysis&utm_source=1103
 
- 75  [   1h]  IBM — Associate Data Engineer - AI & Analytics
-            posted Dec 25, 2026, 10:42 AM EST
-            Buffalo, NY | H1B 1000
-            https://careers.ibm.com/en_US/careers/JobDetail?jobId=129429
+ 70  [today]  DISH TV — Data Analyst I
+            posted Dec 26, 2026 (date only)
+            Englewood, CO, United States
+            https://jobright.ai/jobs/info/6b1320ab1d0a5ca530b40f17?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [   1h]  IBM — Global Mobility Data & Reporting Analyst
-            posted Dec 25, 2026, 10:42 AM EST
-            Raleigh, NC | H1B 1000
-            https://careers.ibm.com/en_US/careers/JobDetail?jobId=135558
+ 67  [   1h]  3 Reasons Consulting — Data Analyst - Military Health
+            posted Dec 26, 2026, 10:09 AM EST
+            Falls Church, VA
+            https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67e50c172017e7373b0a509cd&id=8a78839ea2397fdc01a28b0eb5316c8b
 
- 67  [   2h]  Genuine Parts Company — PIM Data Analyst
-            posted Dec 25, 2026, 10:06 AM EST
-            Birmingham, AL
-            https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/PIM-Data-Analyst_R26_0000004892
+ 67  [   5h]  Colas — Business Intelligence Developer
+            posted Dec 26, 2026, 6:31 AM EST
+            Morristown, NJ
+            https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors
 
- 67  [   6h]  Stanford University — Research Data Analyst
-            posted Dec 25, 2026, 6:16 AM EST
-            Washington, DC, Stanford, CA
-            https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201819
+ 67  [   5h]  Salute — Data Analyst
+            posted Dec 26, 2026, 6:21 AM EST
+            Remote in USA
+            https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5856577-2c4f-400c-bcf3-4f80afedad61&jobId=9203188216758_133&requisitionId=9203188216758_133
 
- 67  [   6h]  University of Redlands — Data Analyst - Inland Empire Mental Health Training & Integration Center
-            posted Dec 25, 2026, 6:01 AM EST
-            Redlands, CA
-            https://recruiting2.ultipro.com/uni1089uor/JobBoard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/OpportunityDetail?opportunityId=d07f31ad-1d7f-4bcf-a763-786f2238a42c
+ 67  [   6h]  MIT Lincoln Laboratory — Data Analyst
+            posted Dec 26, 2026, 5:23 AM EST
+            Lexington, MA
+            https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/?ats=successfactors
 
- 67  [today]  Milliman — Healthcare Data Analyst (MedInsight)
-            posted Dec 24, 2026 (date only)
-            Seattle, Washington, United States
-            https://jobright.ai/jobs/info/6ad7a23054bbabbab070080f?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [  20h]  Lockheed Martin — Data Analyst Early Career - GRS/Core-LMLS Aero Segment
+            posted Dec 25, 2026, 2:55 PM EST
+            Fort Worth, TX
+            https://lockheedmartin.eightfold.ai/careers/job/996478012796
 
- 67  [today]  Pueblo Of Sandia — Data Analyst
-            posted Dec 24, 2026 (date only)
-            Bernalillo, New Mexico, United States
-            https://jobright.ai/jobs/info/6b2d844ac470f06583e4945d?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [  20h]  Lockheed Martin — Data Analyst Early Career
+            posted Dec 25, 2026, 2:55 PM EST
+            Fort Worth, TX
+            https://lockheedmartin.eightfold.ai/careers/job/996478012766
 
- 67  [today]  Community Behavioral Health — Financial Data Analyst
-            posted Dec 24, 2026 (date only)
-            Philadelphia, PA, United States
-            https://jobright.ai/jobs/info/6b2d5e5b1ed0bb05350712be?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [  20h]  VSolvit — Business Data Analyst 1
+            posted Dec 25, 2026, 2:47 PM EST
+            Norco, CA
+            https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206594335396_1&requisitionId=9206594335396_1
 
- 67  [today]  IBM — Global Mobility Data & Reporting Analyst
-            posted Dec 24, 2026 (date only)
-            Raleigh, NC, United States | H1B 1000
-            https://jobright.ai/jobs/info/6ae241d205a39c3e2c718615?utm_campaign=Data%20Analysis&utm_source=1103
+ 66  [  20h]  Lockheed Martin — Machine Learning Engineer Associate – Early Career - Space
+            posted Dec 25, 2026, 2:54 PM EST
+            Littleton, CO
+            https://lockheedmartin.eightfold.ai/careers/job/996477266627
 
  63  [today]  Guidehouse — Jr. Data Scientist
             posted Dec 25, 2026 (date only)
             McLean, VA, United States
             https://jobright.ai/jobs/info/6af5e9fba4a5218a07e813c8?utm_campaign=Data%20Analysis&utm_source=1103
 
- 63  [today]  TikTok — Data Scientist Graduate (TikTok Product) - 2027 Start
-            posted Dec 24, 2026 (date only)
-            San Jose, CA, United States | H1B 1800
-            https://jobright.ai/jobs/info/6afd6377c9f7ca2bdfb2167a?utm_campaign=Data%20Analysis&utm_source=1103
+ 62  [  20h]  Sterling Computers — Backend ML Engineer
+            posted Dec 25, 2026, 3:09 PM EST
+            North Sioux City, SD
+            https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=da76a366-c959-4b2c-a12e-7c294e0c1658&jobId=9201451717624_1&requisitionId=9201451717624_1
 
- 59  [today]  The Voleon Group — Data Scientist
-            posted Dec 25, 2026 (date only)
-            Berkeley, CA, United States
-            https://jobright.ai/jobs/info/6a2703fa7d827633afff8006?utm_campaign=Data%20Analysis&utm_source=1103
+ 62  [  20h]  Lockheed Martin — A/AI Machine Learning Engineer - Enterprise Business Services
+            posted Dec 25, 2026, 2:57 PM EST
+            Fort Worth, TX
+            https://lockheedmartin.eightfold.ai/careers/job/996477966218
 
- 59  [   1h]  IBM — Data Scientist & AI
-            posted Dec 25, 2026, 10:42 AM EST
-            Research Triangle Park, Durham, NC, Durham, NC | H1B 1000
-            https://careers.ibm.com/en_US/careers/JobDetail?jobId=132703
-
- 48  [   1h]  IBM — Entry Level Software Engineer
-            posted Dec 25, 2026, 10:42 AM EST
-            Austin, TX | H1B 1000
-            https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407
+ 62  [  20h]  Minth Group — AI Engineer - Embedded Enablement & Agentic AI
+            posted Dec 25, 2026, 2:35 PM EST
+            Wixom, MI
+            https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fad4e2be-b8f0-4485-a534-2f571cc6d0cd&jobId=9202134238106_7&requisitionId=9202134238106_7
