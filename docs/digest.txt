@@ -1,76 +1,41 @@
-Top 15 of 25 — last 24h — Dec 26, 11:31 AM EST
-
- 75  [  <1h]  United Wheels — Junior Data Engineer
-            posted Dec 26, 2026, 10:41 AM EST
-            Miamisburg, OH
-            https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981
-
- 75  [today]  Zoro.com — Web Analytics Engineer I
-            posted Dec 25, 2026 (date only)
-            Chicago, IL, United States
-            https://jobright.ai/jobs/info/6b1193eb3e3468f6f3db7cea?utm_campaign=Data%20Analysis&utm_source=1103
+Top 8 of 8 — last 24h — Dec 27, 12:00 PM EST
 
  70  [today]  DISH TV — Data Analyst I
             posted Dec 26, 2026 (date only)
             Englewood, CO, United States
             https://jobright.ai/jobs/info/6b1320ab1d0a5ca530b40f17?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [   1h]  3 Reasons Consulting — Data Analyst - Military Health
-            posted Dec 26, 2026, 10:09 AM EST
-            Falls Church, VA
-            https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67e50c172017e7373b0a509cd&id=8a78839ea2397fdc01a28b0eb5316c8b
+ 67  [today]  SHI International Corp. — PubSec Contract Reporting Analyst
+            posted Dec 27, 2026 (date only)
+            Somerset, NJ, United States
+            https://jobright.ai/jobs/info/6af77be4c7349029d70964da?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [   5h]  Colas — Business Intelligence Developer
-            posted Dec 26, 2026, 6:31 AM EST
-            Morristown, NJ
-            https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors
+ 67  [today]  Tekmerion Capital Management, LP — Data Analyst
+            posted Dec 27, 2026 (date only)
+            New York, NY, United States
+            https://jobright.ai/jobs/info/6a88c5a6e8b6601d12908a6b?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [   5h]  Salute — Data Analyst
-            posted Dec 26, 2026, 6:21 AM EST
-            Remote in USA
-            https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5856577-2c4f-400c-bcf3-4f80afedad61&jobId=9203188216758_133&requisitionId=9203188216758_133
+ 66  [  16h]  OpenBots — Junior AI Engineer
+            posted Dec 26, 2026, 7:15 PM EST
+            Sunrise, FL
+            https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454
 
- 67  [   6h]  MIT Lincoln Laboratory — Data Analyst
-            posted Dec 26, 2026, 5:23 AM EST
-            Lexington, MA
-            https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/?ats=successfactors
+ 66  [  16h]  OpenBots — Junior AI Engineer
+            posted Dec 26, 2026, 7:15 PM EST
+            Sunrise, FL
+            https://go.vansh.nyc/2b4
 
- 67  [  20h]  Lockheed Martin — Data Analyst Early Career - GRS/Core-LMLS Aero Segment
-            posted Dec 25, 2026, 2:55 PM EST
-            Fort Worth, TX
-            https://lockheedmartin.eightfold.ai/careers/job/996478012796
+ 63  [today]  Knowesis Inc. — Data Scientist I
+            posted Dec 27, 2026 (date only)
+            Hurlburt Field, FL, United States
+            https://jobright.ai/jobs/info/6b12633eceef8eadd2d74504?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [  20h]  Lockheed Martin — Data Analyst Early Career
-            posted Dec 25, 2026, 2:55 PM EST
-            Fort Worth, TX
-            https://lockheedmartin.eightfold.ai/careers/job/996478012766
+ 59  [  17h]  Brewer Science — Data Scientist 1, 2, Or 3
+            posted Dec 26, 2026, 6:03 PM EST
+            Rolla, MO
+            https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a78839fa2397dff01a264f6738f1cb7
 
- 67  [  20h]  VSolvit — Business Data Analyst 1
-            posted Dec 25, 2026, 2:47 PM EST
-            Norco, CA
-            https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206594335396_1&requisitionId=9206594335396_1
-
- 66  [  20h]  Lockheed Martin — Machine Learning Engineer Associate – Early Career - Space
-            posted Dec 25, 2026, 2:54 PM EST
-            Littleton, CO
-            https://lockheedmartin.eightfold.ai/careers/job/996477266627
-
- 63  [today]  Guidehouse — Jr. Data Scientist
-            posted Dec 25, 2026 (date only)
-            McLean, VA, United States
-            https://jobright.ai/jobs/info/6af5e9fba4a5218a07e813c8?utm_campaign=Data%20Analysis&utm_source=1103
-
- 62  [  20h]  Sterling Computers — Backend ML Engineer
-            posted Dec 25, 2026, 3:09 PM EST
-            North Sioux City, SD
-            https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=da76a366-c959-4b2c-a12e-7c294e0c1658&jobId=9201451717624_1&requisitionId=9201451717624_1
-
- 62  [  20h]  Lockheed Martin — A/AI Machine Learning Engineer - Enterprise Business Services
-            posted Dec 25, 2026, 2:57 PM EST
-            Fort Worth, TX
-            https://lockheedmartin.eightfold.ai/careers/job/996477966218
-
- 62  [  20h]  Minth Group — AI Engineer - Embedded Enablement & Agentic AI
-            posted Dec 25, 2026, 2:35 PM EST
-            Wixom, MI
-            https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fad4e2be-b8f0-4485-a534-2f571cc6d0cd&jobId=9202134238106_7&requisitionId=9202134238106_7
+ 48  [   1h]  Pioneering Evolution — Junior Software Engineer - .NET/Angular
+            posted Dec 27, 2026, 10:21 AM EST
+            Arlington County, Arlington, VA
+            https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1
