@@ -1,51 +1,76 @@
-Top 10 of 10 — last 24h — Dec 28, 4:24 PM EST
+Top 15 of 16 — last 24h — Dec 29, 1:10 PM EST
+
+ 67  [today]  Meditrans — Data Analyst
+            posted Dec 29, 2026 (date only)
+            Lafayette, Louisiana, United States
+            https://jobright.ai/jobs/info/6b33cd8f8a2fac6e2201b316?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 67  [today]  UtiliSave LLC — Forensic Regulatory Data Analyst
+            posted Dec 28, 2026 (date only)
+            New York, NY, United States
+            https://jobright.ai/jobs/info/6b2b17610ca95bbbff87fab6?utm_campaign=Data%20Analysis&utm_source=1103
 
  67  [today]  Judi Health — Underwriting Data Analyst
             posted Dec 28, 2026 (date only)
             Charlotte, NC, United States
             https://jobright.ai/jobs/info/6b32895b2b2cc6cccfe7aaeb?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  SHI International Corp. — PubSec Contract Reporting Analyst
-            posted Dec 27, 2026 (date only)
-            Somerset, NJ, United States
-            https://jobright.ai/jobs/info/6af77be4c7349029d70964da?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [today]  JSL Technologies, Inc. — Technical Data Analyst
+            posted Dec 28, 2026 (date only)
+            Port Hueneme, CA, United States
+            https://jobright.ai/jobs/info/6abffd148ff3fb9b3bc7a09f?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Lockheed Martin — Data Analyst Asc - Early Career
-            posted Dec 27, 2026 (date only)
-            Fort Worth, TX, United States
-            https://jobright.ai/jobs/info/6b22da77665b591caac3d6f6?utm_campaign=Data%20Analysis&utm_source=1103
+ 67  [today]  Workers'​ Compensation Insurance Rating Bureau of California (WCIRB) — Data Analyst - Hybrid
+            posted Dec 28, 2026 (date only)
+            San Francisco, CA, United States
+            https://jobright.ai/jobs/info/6b32d53c253dbcd7bb02bdd7?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Tekmerion Capital Management, LP — Data Analyst
-            posted Dec 27, 2026 (date only)
-            New York, NY, United States
-            https://jobright.ai/jobs/info/6a88c5a6e8b6601d12908a6b?utm_campaign=Data%20Analysis&utm_source=1103
-
- 67  [  21h]  Wash U — Data Analyst - Nephrology
-            posted Dec 27, 2026, 7:00 PM EST
-            Remote in USA
-            https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270
-
- 66  [   6h]  Elastic — Senior Platform Engineer, RevTech Engineering
-            posted Dec 28, 2026, 9:44 AM EST
-            United States | H1B 6
-            https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320
+ 63  [today]  Capital One — Associate, Data Scientist - US Card
+            posted Dec 29, 2026 (date only)
+            McLean, VA, United States
+            https://jobright.ai/jobs/info/6b33e2458a2fac6e2201b9ff?utm_campaign=Data%20Analysis&utm_source=1103
 
  63  [today]  Lentech, Inc. — Junior Data Scientist
             posted Dec 28, 2026 (date only)
             Fort Meade, MD, United States
             https://jobright.ai/jobs/info/6b329964253dbcd7bb02a7e8?utm_campaign=Data%20Analysis&utm_source=1103
 
- 63  [today]  Knowesis Inc. — Data Scientist I
-            posted Dec 27, 2026 (date only)
-            Alexandria, VA, United States
-            https://jobright.ai/jobs/info/6ad1210c256e49282e652e62?utm_campaign=Data%20Analysis&utm_source=1103
+ 63  [today]  Guidehouse — Junior Data Scientist
+            posted Dec 28, 2026 (date only)
+            Arlington, VA, United States
+            https://jobright.ai/jobs/info/6b33e05c8a2fac6e2201b8c9?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 62  [  16h]  Infosys — Generative AI Engineer
+            posted Dec 28, 2026, 8:44 PM EST
+            Houston, TX, Dallas, TX, Raleigh, NC, Charlotte, NC, Richardson, TX
+            https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350
+
+ 62  [  16h]  General Atomics — Machine Learning Engineer 1
+            posted Dec 28, 2026, 8:43 PM EST
+            Poway, CA
+            https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877
+
+ 62  [  16h]  Matrix Global — AI Engineer
+            posted Dec 28, 2026, 8:37 PM EST
+            Miami, FL
+            https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E
+
+ 59  [today]  Roblox — [[2027] Data Scientist - PhD Early Career - Safety](https://jobright.ai/jobs/info/6afb929a06c0aac84dd972b2?utm_campaign=Data%20Analysis&utm_source=1103)
+            posted Dec 29, 2026 (date only)
+            San Mateo, CA, United States
+            https://corp.roblox.com
+
+ 59  [today]  Mortenson — Data Scientist - Data Acquisition and Automation
+            posted Dec 29, 2026 (date only)
+            Minneapolis, MN, United States
+            https://jobright.ai/jobs/info/6b171610846376c5e53c8164?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 59  [today]  Booz Allen Hamilton — Data Scientist
+            posted Dec 29, 2026 (date only)
+            Fort Meade, MD, United States
+            https://jobright.ai/jobs/info/6b264f346b78cb63837099be?utm_campaign=Data%20Analysis&utm_source=1103
 
  59  [today]  OptimusFox — Data Scientist
             posted Dec 28, 2026 (date only)
             United States
             https://jobright.ai/jobs/info/6b328c36253dbcd7bb028cde?utm_campaign=Data%20Analysis&utm_source=1103
-
- 56  [   4h]  Rubrik — Senior AI Engineer, Agentic Systems
-            posted Dec 28, 2026, 11:58 AM EST
-            Palo Alto, CA
-            https://www.rubrik.com/company/careers/departments/job.8274601?gh_jid=8274601
