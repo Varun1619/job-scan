@@ -1,4 +1,9 @@
-Top 15 of 15 — last 24h — Jan 1, 1:22 PM EST
+Top 15 of 18 — last 24h — Jan 1, 1:46 PM EST
+
+ 72  [  10h]  Gusto — Client Platform Engineer
+            posted Jan 1, 2027, 3:03 AM EST
+            Denver, CO - Hybrid
+            https://job-boards.greenhouse.io/gusto/jobs/8193619
 
  70  [today]  The Henry M. Jackson Foundation for the Advancement of Military Medicine — Data Analyst I - CETCE
             posted Dec 31, 2026 (date only)
@@ -15,15 +20,15 @@ Top 15 of 15 — last 24h — Jan 1, 1:22 PM EST
             New York, NY, United States
             https://jobright.ai/jobs/info/6b2af0ed2c400b47be4a4732?utm_campaign=Data%20Analysis&utm_source=1103
 
- 67  [today]  Torentify — Data Analyst
-            posted Dec 31, 2026 (date only)
-            New York, NY, United States
-            https://jobright.ai/jobs/info/6b374cd42b2a00ec06fcef29?utm_campaign=Data%20Analysis&utm_source=1103
-
  67  [today]  TowneBank — Business Data Analyst
             posted Dec 31, 2026 (date only)
             Norfolk, VA, United States
             https://jobright.ai/jobs/info/6b36bc2f58d1f681241538fd?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 67  [today]  Torentify — Data Analyst
+            posted Dec 31, 2026 (date only)
+            New York, NY, United States
+            https://jobright.ai/jobs/info/6b374cd42b2a00ec06fcef29?utm_campaign=Data%20Analysis&utm_source=1103
 
  66  [  19h]  HMSA — Associate AI Engineer
             posted Dec 31, 2026, 6:10 PM EST
@@ -39,6 +44,16 @@ Top 15 of 15 — last 24h — Jan 1, 1:22 PM EST
             posted Dec 31, 2026 (date only)
             Bedford, IN, United States
             https://jobright.ai/jobs/info/6b37025e6887318a209d2150?utm_campaign=Data%20Analysis&utm_source=1103
+
+ 62  [  10h]  Gusto — Enterprise Application AI Engineer
+            posted Jan 1, 2027, 3:02 AM EST
+            San Francisco, CA, United States
+            https://job-boards.greenhouse.io/gusto/jobs/7369003
+
+ 62  [  11h]  Databricks — AI Engineer – Forward Deployed Engineering (AI FDE)
+            posted Jan 1, 2027, 2:30 AM EST
+            United States | H1B 385
+            https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002
 
  62  [  18h]  Fortinet — Early Careers: Applied AI Engineer
             posted Dec 31, 2026, 6:48 PM EST
@@ -59,18 +74,3 @@ Top 15 of 15 — last 24h — Jan 1, 1:22 PM EST
             posted Jan 1, 2027 (date only)
             San Mateo, CA, United States
             https://corp.roblox.com
-
- 59  [today]  Venmo — Data Scientist - Payments Risk Management & Data analytics
-            posted Jan 1, 2027 (date only)
-            San Jose, CA, United States
-            https://jobright.ai/jobs/info/6aaa07e828e24cb38513df9c?utm_campaign=Data%20Analysis&utm_source=1103
-
- 59  [today]  Intercom — GTM Data Scientist
-            posted Dec 31, 2026 (date only)
-            San Francisco, CA, United States
-            https://jobright.ai/jobs/info/6afdc4acf3e7976cc6108720?utm_campaign=Data%20Analysis&utm_source=1103
-
- 59  [today]  FanDuel — Data Scientist (All Levels)
-            posted Dec 31, 2026 (date only)
-            Jersey City, NJ, United States
-            https://jobright.ai/jobs/info/6b1a06aba6d9897b41ee9419?utm_campaign=Data%20Analysis&utm_source=1103
